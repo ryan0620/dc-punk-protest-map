@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>“Does Ronald Reagan Speak for You?”: D.C. Punk Protest and the Sound of Dissent</title>
+<meta name="description" content="An interactive map of the Washington, D.C. hardcore punk scene and its protests, 1982–1992.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Stardos+Stencil:wght@700&family=Permanent+Marker&family=Special+Elite&family=Courier+Prime:wght@400;700&family=Archivo+Black&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="style.css?v=236">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1>“Does Ronald Reagan Speak for You?”: D.C. Punk Protest and the Sound of Dissent</h1>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button class="tab" role="tab" type="button" data-tab="intro" aria-selected="true">Intro</button>
+    <button class="tab" role="tab" type="button" data-tab="events" aria-selected="false">Events</button>
+    <button class="tab" role="tab" type="button" data-tab="background" aria-selected="false">Background</button>
+  </nav>
+</header>
+
+<main class="layout">
+  <section class="map-wrap" aria-label="Map">
+    <div id="map"></div>
+
+    <div class="legend" id="legend">
+      <button class="legend-title" id="legendBtn" type="button" aria-expanded="true" aria-controls="legendBody">Legend <span class="caret" aria-hidden="true">▾</span></button>
+      <div class="legend-body" id="legendBody">
+        <ul id="legendList"></ul>
+      </div>
+    </div>
+
+    <nav class="timeline" aria-label="Timeline">
+      <div class="tl-track" id="tlTrack"></div>
+      <div class="tl-years" id="tlYears"></div>
+      <div class="tl-bands" id="tlBands" aria-hidden="true"></div>
+    </nav>
+  </section>
+
+  <aside class="panel" id="panel" aria-live="polite"></aside>
+</main>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" id="lbClose" type="button" aria-label="Close">×</button>
+  <img id="lbImg" alt="">
+  <p class="lb-cap" id="lbCap"></p>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="zones.js?v=202"></script>
+<script src="data.js?v=230"></script>
+<script src="research.js?v=146"></script>
+<script src="captions.js?v=112"></script>
+<script src="background.js?v=136"></script>
+<script src="app.js?v=240"></script>
+</body>
+</html>
